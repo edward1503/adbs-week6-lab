@@ -404,7 +404,7 @@ so run it as soon as you open the notebook.
 COLAB_SETUP = """
 # Google Colab: install PostgreSQL 17 and the lab files (about 2 minutes, once per session)
 import os, subprocess, sys
-LAB_BRANCH = "khai-guided"      # TODO before merging: back to "main"
+LAB_BRANCH = "khai-guided"
 os.makedirs("/content/week6-lab", exist_ok=True)
 os.chdir("/content/week6-lab")
 setup = subprocess.Popen(
